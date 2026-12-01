@@ -2,6 +2,16 @@
 
 # Samarkand
 
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=metaphore.samarkand-vscode-theme"><img src="https://vsmarketplacebadges.dev/version/metaphore.samarkand-vscode-theme.svg?style=flat-square&label=Marketplace&color=B49BD6" alt="Visual Studio Marketplace Version"></a>
+  &nbsp;&nbsp;
+  <a href="https://marketplace.visualstudio.com/items?itemName=metaphore.samarkand-vscode-theme"><img src="https://vsmarketplacebadges.dev/installs/metaphore.samarkand-vscode-theme.svg?style=flat-square&label=Installs&color=82A7DE" alt="Visual Studio Marketplace Installs"></a>
+  &nbsp;&nbsp;
+  <a href="https://marketplace.visualstudio.com/items?itemName=metaphore.samarkand-vscode-theme"><img src="https://vsmarketplacebadges.dev/rating/metaphore.samarkand-vscode-theme.svg?style=flat-square&label=Rating&color=AFC488" alt="Visual Studio Marketplace Rating"></a>
+  &nbsp;&nbsp;
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-E3B55E?style=flat-square" alt="License: MIT"></a>
+</p>
+
 Turquoise domes against a lapis night; saffron and pomegranate glazed on sun-warmed sand. Samarkand brings the colors of Persian tilework to VS Code in two themes, one for night and one for day.
 
 - **Samarkand Night**: dark blue background, warm off-white text.
@@ -104,16 +114,6 @@ code --install-extension samarkand-vscode-theme-<version>.vsix
   "editor.renderLineHighlight": "all"
 }
 ```
-
-## Development
-
-| Command | What it does |
-|---|---|
-| `npm run package` | Builds `samarkand-vscode-theme-<version>.vsix` |
-| `npm run publish` | Publishes to the Visual Studio Marketplace |
-| `npm run publish:ovsx` | Publishes to the Open VSX Registry |
-
-Press `F5` to launch an Extension Development Host, then run **Preferences: Color Theme**.
 
 ## License
 
