@@ -1,0 +1,54 @@
+{
+  "name": "samarkand-vscode-theme",
+  "displayName": "Samarkand",
+  "version": "0.1.0",
+  "description": "Turquoise domes, lapis nights and sun-warmed sand: a dark and a light theme in the colors of Persian tilework.",
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "samarkand",
+    "persian",
+    "color",
+    "theme",
+    "vscode",
+    "dark",
+    "light",
+    "night",
+    "day"
+  ],
+  "homepage": "https://github.com/paccodes/samarkand-vscode-theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paccodes/samarkand-vscode-theme"
+  },
+  "license": "MIT",
+  "publisher": "metaphore",
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish",
+    "publish:ovsx": "ovsx publish"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Samarkand Night",
+        "path": "./themes/samarkand-night-color-theme.json",
+        "uiTheme": "vs-dark"
+      },
+      {
+        "label": "Samarkand Day",
+        "path": "./themes/samarkand-day-color-theme.json",
+        "uiTheme": "vs"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.0.0",
+    "ovsx": "^1.2.0"
+  },
+  "engines": {
+    "vscode": "^1.77.0"
+  },
+  "icon": "icon.png"
+}
